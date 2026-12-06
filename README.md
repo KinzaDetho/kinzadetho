@@ -1,4 +1,8 @@
-
+<p align="center">
+  <img src="./kinza avatar.png.png"
+       width="180"
+       alt="Kinza's developer avatar"/>
+</p>
 <h1 align="center">Hey there! 👋 I'm Kinza Detho</h1>
 
 <h3 align="center">
