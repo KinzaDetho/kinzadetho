@@ -2,24 +2,33 @@
 <h1 align="center">Hey there! 👋 I'm Kinza Detho</h1>
 
 <h3 align="center">
-  Software Engineering Student | UI/UX Designer
+  Software Engineering Student @ FAST-NUCES
 </h3>
 
 <p align="center">
-  Learning, building, and exploring the world of technology.
+  Aspiring Full-Stack Developer | Exploring UI/UX Design
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kinza-detho-789b52332/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <img src="https://img.shields.io/badge/University-FAST--NUCES-blue?style=for-the-badge" />
 </p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🎓 Software Engineering undergraduate at FAST-NUCES.
-- 💻 Interested in software development and building meaningful projects.
-- 🌱 Currently exploring Full-Stack Development (MERN).
-- 🎨 Exploring UI/UX Design and user-centered experiences.
-- 🚀 Always curious to learn, experiment, and grow.
+I'm a Software Engineering undergraduate at **FAST National University of Computer and Emerging Sciences (FAST-NUCES)**, interested in software development, technology, and creative problem-solving.
 
-### 🛠️ Technologies & Tools
+- 🎓 Studying Software Engineering at FAST-NUCES.
+- 💻 Exploring Full-Stack Development.
+- 🌱 Currently learning the MERN stack.
+- 🎨 Interested in UI/UX Design and user-centered experiences.
+- 🚀 Focused on improving my technical skills through continuous learning and practical projects.
+
+### 🛠️ Tech Stack
 
 **Programming Languages**
 
@@ -27,7 +36,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js" />
 </p>
 
-**Tools & Platforms**
+**Tools & Technologies**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,unity" />
@@ -35,21 +44,30 @@
 
 ### 📚 Currently Learning
 
-- MongoDB, Express.js, React.js & Node.js
-- Frontend Development
+- MongoDB
+- Express.js
+- React.js
+- Node.js
 - UI/UX Design
-- Problem Solving & Software Engineering
+- Frontend Development
 
-### 🌐 Connect With Me
+### 🎯 Goals
+
+- Build practical software projects.
+- Strengthen my development and problem-solving skills.
+- Explore the intersection of technology and design.
+- Grow as a software engineer.
+
+### 🤝 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/">
-    LinkedIn
+  <a href="https://www.linkedin.com/in/kinza-detho-789b52332/">
+    <img src="https://img.shields.io/badge/LinkedIn-Kinza%20Detho-blue?style=flat-square&logo=linkedin" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Consistency turns learning into progress."</i>
+  <i>"Learning by building, growing with every commit."</i>
 </p>
