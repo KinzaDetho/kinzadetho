@@ -2,7 +2,7 @@
 <h1 align="center">Hey there! 👋 I'm Kinza Detho</h1>
 
 <h3 align="center">
-  Software Engineering Student | Aspiring Full-Stack Developer
+  Software Engineering Student | UI/UX Designer
 </h3>
 
 <p align="center">
