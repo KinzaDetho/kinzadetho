@@ -68,6 +68,17 @@ I'm a Software Engineering undergraduate at **FAST National University of Comput
 
 ---
 
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KinzaDetho&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KinzaDetho&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KinzaDetho&theme=tokyonight&hide_border=true" />
+</p>
+
 <p align="center">
   <i>"Learning by building, growing with every commit."</i>
 </p>
